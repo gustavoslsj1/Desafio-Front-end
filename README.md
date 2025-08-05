@@ -36,7 +36,7 @@ Passos para Inicializar o Projeto
 Clone o repositório:
 
 
-git clone https://github.com/seu-usuario/desafio-front.git
+git clone https://github.com/gustavoslsj1/Desafio-Front-end.git
 cd desafio-front
 Instale as dependências:
 

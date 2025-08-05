@@ -34,7 +34,6 @@ export default function FormPage() {
   const [respostasAbertas, setRespostasAbertas] = useState<
     Record<string, string>
   >({});
-  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     const formId = params.id as string;
@@ -51,8 +50,6 @@ export default function FormPage() {
       });
       setOpcoes(opcoesMap);
     }
-
-    setLoading(false);
   }, [params.id]);
 
   const handleInputChange = (perguntaId: string, value: any) => {
@@ -143,6 +140,12 @@ export default function FormPage() {
           <Input
             type="number"
             value={respostas[pergunta.id] || ""}
+            onKeyDown={(e) => {
+              const allowedKeys = ["Backspace"];
+              if (!/[0-9]/.test(e.key) && !allowedKeys.includes(e.key)) {
+                e.preventDefault();
+              }
+            }}
             onChange={(e) => handleInputChange(pergunta.id, e.target.value)}
             placeholder="Digite um número inteiro"
           />
@@ -154,6 +157,12 @@ export default function FormPage() {
             type="number"
             step="0.01"
             value={respostas[pergunta.id] || ""}
+            onKeyDown={(e) => {
+              const allowedKeys = ["Backspace"];
+              if (!/[0-9]/.test(e.key) && !allowedKeys.includes(e.key)) {
+                e.preventDefault();
+              }
+            }}
             onChange={(e) => handleInputChange(pergunta.id, e.target.value)}
             placeholder="Digite um número decimal"
           />
@@ -266,14 +275,6 @@ export default function FormPage() {
         );
     }
   };
-
-  if (loading) {
-    return (
-      <div className="min-h-screen bg-gray-50 flex items-center justify-center">
-        Carregando...
-      </div>
-    );
-  }
 
   if (!formulario) {
     return (

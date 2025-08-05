@@ -1,36 +1,79 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Desafio Front-End
+Este é um projeto de formulário dinâmico desenvolvido com React, TypeScript, Next.js, Twind, Lucid React e localStorage como backend mockado.
 
-## Getting Started
+Tecnologias Usadas
+React: Biblioteca JavaScript para construção de interfaces de usuário.
 
-First, run the development server:
+TypeScript: Superset do JavaScript que adiciona tipagem estática ao código.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
+Next.js: Framework React para renderização do lado do servidor e geração de sites estáticos.
+
+Twind: Framework utilitário para CSS.
+
+Lucid React: Biblioteca de componentes UI.
+
+localStorage: Persistência de dados no navegador.
+
+pnpm: Gerenciador de pacotes rápido e eficiente.
+
+Estrutura do Projeto
+
+.
+├── app/                   # Páginas e componentes principais
+├── src/
+│   ├── global/            # Componentes reutilizáveis
+│   ├── types/             # Definições de tipos TypeScript
+├── public/                # Arquivos públicos
+├── node_modules/          # Dependências do projeto
+├── package.json           # Configuração de dependências e scripts
+└── tsconfig.json          # Configurações do TypeScript
+Instalação
+Requisitos
+pnpm: Você deve ter o pnpm instalado. Se não tiver, pode instalá-lo globalmente com:
+
+npm install -g pnpm
+Passos para Inicializar o Projeto
+Clone o repositório:
+
+
+git clone https://github.com/seu-usuario/desafio-front.git
+cd desafio-front
+Instale as dependências:
+
+Com pnpm, instale as dependências do projeto:
+
+pnpm install
+Isso vai instalar todas as dependências listadas no arquivo package.json.
+
+Inicie o servidor de desenvolvimento:
+
+Para iniciar o servidor de desenvolvimento do Next.js, execute o seguinte comando:
+
 pnpm dev
-# or
-bun dev
-```
+Acesse o projeto:
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Após iniciar o servidor, você pode acessar a aplicação no seu navegador em http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Scripts
+Aqui estão alguns scripts que você pode usar com o pnpm:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Iniciar o servidor de desenvolvimento:
 
-## Learn More
+pnpm dev
+Construir a versão de produção:
 
-To learn more about Next.js, take a look at the following resources:
+pnpm build
+Executar a versão de produção:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Após construir a versão de produção, você pode rodar o servidor com:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+pnpm start
 
-## Deploy on Vercel
+Funcionalidades
+Criação de Formulários Dinâmicos
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Edição de Formulários
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Visualização de Respostas
+
+Persistência com localStorage (usado como backend mockado)
